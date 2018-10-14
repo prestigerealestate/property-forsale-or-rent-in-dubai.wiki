@@ -7,7 +7,7 @@ All these major key elements attract property investors from all over the world 
 
 Attractive Investment residential and commercial projects are still coming up day by day. Major property developers are playing a vital role for property investments in Dubai. Main property developers are **Emaar, MAG Property Development, Jumeirah Golf Estates, Damac, Meraas, Azizi, Dubai Properties, Deyaar, Dubai Holdings, Ellington, Lootah, Nakheel, Tiger Group, Select Group, Meraki Developers, Binghatti Developers, Shapoorji Pallonji, Tecom Investments, Mazaya, Al Ghurarir, Sobha Property Developers, The Heart of Europe, Al Futtaim, Nshama, Prescott Developers, Danube, Dubai Pearl, Majid Al Futtaim, Seven Tides, Omniyat, Tanmiyat, Al Habtoor, GGICO, ALDAR** and etc. All those developers are currently undergoing many off-plan properties in freehold and leasehold areas. 
 
-[https://prestigedubai.com/property-for-sale/](Apartments for Sale in Dubai):
+[Apartments for Sale in Dubai](https://prestigedubai.com/property-for-sale/):
 Property investors are keenly interested to invest with the Property Market here in Dubai. The reason for this is because of the high return on investments that can be found in Dubai from the properties available here. Residential projects offer a minimum return on investment from 7% per year. It attracts the investors to invest and can see their investments grow quite rapidly. 
 
 Property developers are always developing high-end residential projects in Dubai and many are at very affordable prices with great payment plans in some off plan projects. Dubai’s property landscape is increasing daily, to fulfill the needs of the local residential market people are increasingly using Prestige Real Estate to buy their apartments in Dubai.
